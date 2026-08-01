@@ -1,1 +1,0 @@
-const sttn = document.querySelector()
